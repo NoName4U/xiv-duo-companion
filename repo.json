@@ -1,0 +1,34 @@
+[
+  {
+    "Author": "NoName4U",
+    "Name": "XIV Duo Companion Bridge",
+    "InternalName": "XivDuoBridge",
+    "AssemblyVersion": "1.4.0.0",
+    "Description": "Serves a JSON snapshot of the game state (party, HP/MP, hotbars, job gauge, map coordinates, zone, chat, cooldowns) over WebSocket and HTTP on your LAN, and hosts the companion PWA for a second screen. Protected by a pairing key; type /xivduo in game for the link. Configure it with xivduo.json next to the DLL. Based on Thor XIV Companion by phyro (MIT).",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "companion",
+      "second-screen",
+      "dual-screen",
+      "websocket",
+      "hotbar",
+      "map",
+      "handheld"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Second-screen FFXIV companion: your controller hotbar, job gauge, live map and chat on a dual-screen handheld, phone or browser.",
+    "AcceptsFeedback": true,
+    "IconUrl": "https://raw.githubusercontent.com/NoName4U/xiv-duo-companion/main/branding/icon-512.png",
+    "RepoUrl": "https://github.com/NoName4U/xiv-duo-companion",
+    "DownloadLinkInstall": "https://github.com/NoName4U/xiv-duo-companion/releases/download/v1.4.0/XivDuoBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/NoName4U/xiv-duo-companion/releases/download/v1.4.0/XivDuoBridge.zip",
+    "DownloadLinkTesting": "https://github.com/NoName4U/xiv-duo-companion/releases/download/v1.4.0/XivDuoBridge.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1796510106
+  }
+]
